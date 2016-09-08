@@ -1,5 +1,3 @@
-# API
-
 ## getPositions
 ```javascript
 Promise getPositions()
