@@ -52,6 +52,9 @@ When a new trade is made, this channel updates with information regarding the tr
 ### Broker summaries `brokertradesummary`
 Pushes data about which brokers are long/short, and also how big their current net volume is.
 
+### Positions `positions`
+Get data about your own positions.
+
 ### Orders `orders`
 Seems like this channel is currently unused. See `orderdepths` instead.
 
