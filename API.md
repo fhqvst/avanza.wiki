@@ -1,4 +1,4 @@
-# NOTE: This Wiki is only for versions < 1.0.0. For 1.0.0 docs, refer to [API.md](../../blob/master/API.md).
+# NOTE: This Wiki is only for versions < 1.0.0. For 1.0.0 docs, refer to [API.md](../blob/master/API.md).
 
 ## getPositions
 ```javascript
