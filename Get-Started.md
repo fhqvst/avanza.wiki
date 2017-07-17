@@ -1,3 +1,5 @@
+# NOTE: This Wiki is only for versions < 1.0.0. For 1.0.0 docs, refer to [API.md](../blob/master/API.md).
+
 The first step into the world of ~~gambling~~ professional trading, using the private Avanza API, involves authenticating yourself.
 
 ```
